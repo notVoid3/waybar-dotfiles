@@ -1,0 +1,43 @@
+* {
+/* `otf-font-awesome` is required to be installed for icons */
+	font-family: FontAwesome, SF Pro Display;
+	font-size: 13px;
+	font-weight: Bold;
+	min-height: 0;
+}
+
+window#waybar {
+	background: #121417;
+	color: #252830;
+	box-shadow: inset 0 3px rgba(0, 0, 0, 0.2);
+}
+
+#custom-start, #taskbar, #tray, #wireplumber, #clock {
+	padding: 6px;
+	margin: 5px;
+	border-radius: 5px;
+	background-color: #252830;
+}
+
+#taskbar.empty {
+	background-color: transparent;
+}
+
+#tray, #wireplumber {
+	color: #67899C;
+}
+
+#clock {
+	color: #B1AE8B;
+}
+
+#custom-separator {
+	margin-left: 3px;
+	margin-right: 3px;
+}
+#custom-start {
+	font-size: 15px;
+	background-image: url("/home/emanon/.config/waybar/icons/copland.png");
+	background-position: center;
+	background-repeat: no-repeat;
+}

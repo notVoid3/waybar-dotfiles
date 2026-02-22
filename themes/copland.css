@@ -1,0 +1,46 @@
+* {
+/* `otf-font-awesome` is required to be installed for icons */
+	font-family: FontAwesome, Terminus;
+	font-size: 15px;
+	font-weight: bold;
+}
+
+window#waybar {
+	background: #121212;
+	border-top: 2px solid #383f42;
+	border-bottom: 3px solid #141b1e;
+	color: #dadada;
+}
+
+#custom-start, #clock, #wireplumber, #tray {
+	padding: 5px;
+}
+
+#custom-start {
+	font-size: 18px;
+	background-image: url("/home/lain/.config/waybar/icons/copland.png");
+	background-position: center;
+	background-repeat: no-repeat;
+	margin-left: 3px;
+}
+
+#workspaces {
+	color: #dadada;
+}
+
+#taskbar button {
+	margin-right: 5px;
+}
+
+#taskbar button.active {
+	color: #8ccf7e;
+}
+
+#wireplumber {
+	color: #e5c76b;
+}
+
+#clock {
+	color: #67b0e8;
+	margin-right: 3px;
+}

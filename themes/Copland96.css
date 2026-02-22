@@ -1,0 +1,64 @@
+* {
+/* `otf-font-awesome` is required to be installed for icons */
+	font-family: FontAwesome, Terminus;
+	font-size: 15px;
+	font-weight: bold;
+	min-height: 0;
+}
+
+window#waybar {
+	background: #121212;
+	border-top: 3px solid #383f42;
+}
+
+.modules-right {
+	margin: 5px;
+	border-left: 2px solid #383f42;
+	border-top: 2px solid #383f42;
+	background-color: #090909;
+	/* background-color: rgba(0, 0, 0, 0.3); */
+}
+
+#custom-start, #clock, #tray, #wireplumber {
+	padding-left: 8px;
+	padding-right: 8px;
+}
+
+#custom-start {
+	font-size: 18px;
+	background-image: url("/home/lain/.config/waybar/icons/copland.png");
+	background-position: center;
+	background-repeat: no-repeat;
+	margin-left: 3px;
+}
+
+#taskbar button {
+	margin: 5px;
+	border-radius: 0px;
+	border-top: 2px solid #383f42;
+	border-left: 2px solid #383f42;
+	
+	border-right: 2px solid #141b1e;
+	border-bottom: 2px solid #141b1e;
+	background-color: #121212;
+	color: #fff;
+}
+
+#taskbar button.active {
+        border-bottom: 2px solid #383f42;
+        border-right: 2px solid #383f42;
+
+        border-left: 2px solid #141b1e;
+        border-top: 2px solid #141b1e;
+	background-color: rgba(84, 84, 84, 0.3);
+	color: #42a7cf; 
+}
+
+#wireplumber {
+	color: #e5c76b;
+}
+
+#clock {
+	color: #67b0e8;
+	margin-right: 3px;
+}

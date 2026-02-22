@@ -1,0 +1,62 @@
+// ------> B a r  c o n f i g s
+{
+  "layer": "top",
+  "position": "top",
+  "height": 23,
+  "spacing": 3,
+
+  "modules-left": ["custom/start" ],
+  "modules-center": [],
+  "modules-right": ["tray", "wireplumber", "clock"],
+
+// Separator
+    "custom/separator": {
+      "format": "|",
+      "interval": "once",
+      "tooltip": false
+},
+
+ 
+// ------> M o d u l e s : 
+// Modules Left
+  "custom/start": {
+    "format": "     ",
+    "on-click": "rofi -show drun",
+    "tooltip": false 
+},
+
+  "wlr/taskbar": {
+    "format": "{icon} {title:.15}",
+    "icon-size": "26",
+    "on-click": "activate",
+    "on-click-middle": "close",
+    "ignore-list": [],
+    "app_ids-mapping": {
+      "firefoxdeveloperedition": "firefox-developer-edition"
+    },
+    "rewrite": {
+        "Firefox Web Browser": "Firefox",
+        "Kitty": "Terminal",
+	"GLFW-Application": "VRack"    
+    }
+  },
+
+
+// Modules Right
+  "wireplumber": {
+    "format": "{icon}",
+    "format-icons": ["", "", ""],
+    "format-muted": "",
+    "on-click": "kitty -e alsamixer",
+    "scroll-step": 5
+  },
+
+  "clock": {
+    "format": "{:%H:%M %p}",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+  },
+
+  "tray": {
+    "spacing": 4
+  }
+}

@@ -1,0 +1,17 @@
+* {
+/* `otf-font-awesome` is required to be installed for icons */
+	font-family: FontAwesome, Terminus;
+	font-size: 15px;
+	font-weight: bold;
+}
+
+window#waybar {
+	background: #707a7e;
+	border-top: 2px solid #9ba8ae;
+	border-bottom: 2px solid #495054;
+	color: #000000;
+}
+
+#launcher, #clock, #pipewire, #tray {
+	padding: 5px;
+}

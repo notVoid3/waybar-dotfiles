@@ -1,0 +1,28 @@
+* {
+/* `otf-font-awesome` is required to be installed for icons */
+	font-family: FontAwesome, SF Pro Display;
+	font-size: 13px;
+	font-weight: Bold;
+	min-height: 0;
+}
+
+window#waybar {
+	background: transparent;
+}
+
+#custom-start, #custom-weather, #tray, #wireplumber, #clock {
+	padding: 6px;
+	background-color: #242424;
+	border-radius: 5px;
+}
+
+#custom-separator {
+	margin-left: 3px;
+	margin-right: 3px;
+}
+#custom-start {
+	font-size: 15px;
+	background-image: url("/home/emanon/.config/waybar/icons/copland.png");
+	background-position: center;
+	background-repeat: no-repeat;
+}

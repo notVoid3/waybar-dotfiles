@@ -1,0 +1,66 @@
+// ------> B a r  c o n f i g s
+{
+  "layer": "bot",
+  "height": 32,
+  "spacing": 0,
+
+  "modules-left": ["ext/workspaces"],
+  "modules-center": [],
+  "modules-right": ["tray", "wireplumber", "clock"],
+
+// ------> M o d u l e s : 
+// Modules Left
+"hyprland/window": {
+    "format": "{}",
+    "rewrite": {
+        "(.*) — Mozilla Firefox": "$1",
+        "(.*) - fish": "> [$1]"
+    },
+    "separate-outputs": true
+},
+
+
+// Modules Center
+"ext/workspaces": {
+  "format": "{icon}",
+  "ignore-hidden": true,
+  "on-click": "activate",
+  "format-icons": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "urgent": "",
+    "active": "",
+    "default": ""
+  },
+  "sort-by-id": true,
+},
+
+"hyprland/workspaces": {
+  "format": "{icon}",
+  "on-click": "activate",
+  "sort-by-number": false
+},
+
+
+// Modules Right
+  "wireplumber": {
+    "format": "{icon}",
+    "format-icons": ["", "", ""],
+    "format-muted": "",
+    "on-click": "kitty -e alsamixer",
+    "scroll-step": 5
+  },
+
+  "clock": {
+    "format": "{:%H:%M %p}",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+  },
+
+  "tray": {
+    "icon-size": 16,
+    "spacing": 10
+  }
+}
